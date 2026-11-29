@@ -270,6 +270,7 @@ function initProjectDetail() {
 
     const clientEl = document.getElementById('dyn-client');
     const yearEl = document.getElementById('dyn-year');
+    const rubroEl = document.getElementById('dyn-rubro');
     const servicesEl = document.getElementById('dyn-services');
     const toolsEl = document.getElementById('dyn-tools');
 
@@ -284,9 +285,14 @@ function initProjectDetail() {
     }
     
     if (yearEl) yearEl.textContent = project.year || '—';
+
+    const rubroData = project.rubro || project.area;
+    if (rubroEl) {
+        rubroEl.textContent = Array.isArray(rubroData) ? rubroData.join(', ') : (rubroData || '—');
+    }
+
     if (servicesEl) servicesEl.textContent = Array.isArray(project.servicios) ? project.servicios.join(', ') : (project.servicios || '—');
     if (toolsEl) toolsEl.textContent = Array.isArray(project.herramientas || project.tools) ? (project.herramientas || project.tools).join(', ') : (project.herramientas || project.tools || '—');
-
     if (container && project.galeria) {
         container.innerHTML = '';
 
