@@ -5,6 +5,7 @@ const DATOS_GLOBALES = {
       "titulo": "CODÚ",
       "cliente": "Coddou Brothers",
       "year": "2025",
+      "rubro": "Arte y cultura, Moda",
       "tools": ["Illustrator", "Figma"],
       "servicios": ["Branding", "Shopify/UX"],
       "herramientas": ["Shopify", "Figma", "Klaviyo", "Adobe Suite"],
@@ -119,6 +120,7 @@ const DATOS_GLOBALES = {
       "titulo": "DOLEMOS",
       "cliente": "Proyecto de Título UC",
       "year": "2025",
+      "rubro": "Diseño crítico, Salud y Arte y cultura",
       "servicios": ["Investigación-Creación", "Branding", "Diseño Museográfico", "Dirección de Arte"],
       "herramientas": ["Adobe Suite", "Figma", "Fotografía"],
       "descripcion": "Dolemos: Laboratorio de Diseño Crítico (DSI) enfocado en la visibilización del dolor invisible. Un proyecto de investigación-acción que integró identidad visual, museografía inmersiva y gestión de contenidos interdisciplinarios para generar justicia narrativa.",
@@ -126,7 +128,7 @@ const DATOS_GLOBALES = {
       "galeria": [
         {
           "layout": "full",
-          "src": "dolemos.jpg",
+          "src": "dolemos.webp",
           "sectionTitle": "Inicio"
         },
         {
@@ -158,7 +160,7 @@ const DATOS_GLOBALES = {
           "layout": "full"
         },
         {
-          "src": "dolemos.jpg",
+          "src": "dolemos.webp",
           "text": "El proyecto se articuló de manera interdisciplinaria, contando con el respaldo de la Corporación de Fibromialgia y la mediación del psicólogo clínico Rodrigo Cohn, lo que garantizó la contención ética y emocional del proceso. A través de talleres presenciales de cocreación en los que participaron 12 pacientes, el objetivo del DSI fue generar una irrupción en el espacio público, permitiendo a estas mujeres reclamar su justicia narrativa y transformar su silencio en un hecho social compartido.",
           "layout": "text-right",
           "sectionTitle": "Branding"
@@ -226,6 +228,7 @@ const DATOS_GLOBALES = {
       "titulo": "BRODERIE",
       "cliente": "Broderie Chile",
       "year": "2025",
+      "rubro": "Textil, Hogar y Moda",
       "servicios": ["Branding", "Diseño UI/UX (Shopify)", "Packaging & RRSS"],
       "herramientas": ["Shopify", "Figma", "Photoshop"],
       "descripcion": "Broderie transformó su presencia digital modernizando su identidad visual y creando una experiencia e-commerce que transmite tranquilidad, sofisticación y confianza absoluta.",
@@ -288,11 +291,10 @@ const DATOS_GLOBALES = {
   "titulo": "BeHealthy",
   "cliente": "BeHealthy Chile",
   "year": "2025",
-  "servicios": ["Dirección de Arte", "Packaging & Normativa Legal", "Diseño UI/UX (Shopify)", "Social Media Strategy"],
   "herramientas": ["Illustrator", "Figma", "Shopify", "Canva Pro"],
   "descripcion": "Behealthy, marca de suplementos basados en ingredientes naturales, necesitaba dar un salto de madurez visual. El reto principal no era únicamente rediseñar empaques para vender más, sino transformar un simple catálogo de productos en una plataforma que transmitiera verdadero bienestar y confianza en cada punto de contacto. El proyecto comenzó con la reestructuración de su línea estrella y, debido al éxito de la implementación, evolucionó hacia la dirección de arte integral de la marca, abarcando lanzamientos físicos, ecosistema digital y estrategia de contenidos.",
   "cita": "Dirección de arte integral: desde la precisión técnica de la etiqueta médica hasta la experiencia de compra en Shopify.",
-  "imagen": "behealthy-melena.png",
+  "imagen": "behealthy-melena.webp",
   "categoria": "Branding",
   "filtro": ["branding", "packaging"],
   "claseTamano": "item-wide",
@@ -307,33 +309,32 @@ const DATOS_GLOBALES = {
     },
     {
       "layout": "text-left",
-      "src": "behealthy-claro.jpg",
+      "src": "behealthy-claro.webp",
       "text": "Nos alejamos de la estructura tradicional de e-commerce frío para construir un Lookbook de revista rico en imágenes y detalles visuales. El diseño pone el foco en el bienestar como estilo de vida, recordando al usuario que la elegancia en los momentos de descanso es un acto esencial de autocuidado y de sentirse bonita en casa.",
       "sectionTitle": "Identidad Visual",
     },
         {
       "layout": "narrative-center",
-      "subtitle": "PILAR 01 /// IDENTIDAD VISUAL & SISTEMA BASE",
       "text": "El punto de partida consistió en tomar la base y la esencia del logo original, sometiéndolo a una reingeniería para resolver problemas de legibilidad y escalabilidad. Se creó un sistema de 3 variantes (Principal, Alternativo e Icono) y se expandió el universo visual para otorgar versatilidad a la fundación."
     },
     {
       "layout": "full",
-      "src": "behealthy-paleta.jpg",
+      "src": "behealthy-paleta.webp",
       "sectionTitle": "Identidad Visual",
     },
     {
       "layout": "text-left",
-      "src": "behealthy-melena.png",
+      "src": "behealthy-melena.webp",
       "text": "Nos alejamos de la estructura tradicional de e-commerce frío para construir un Lookbook de revista rico en imágenes y detalles visuales. El diseño pone el foco en el bienestar como estilo de vida, recordando al usuario que la elegancia en los momentos de descanso es un acto esencial de autocuidado y de sentirse bonita en casa.",
       "sectionTitle": "Intro",
     },
     {
       "layout": "full",
-      "src": "behealthy-gotero-sombras.jpg",
+      "src": "behealthy-gotero-sombras.webp",
     },
     {
       "layout": "text-left",
-      "src": "detox-gomitas.png",
+      "src": "detox-gomitas.webp",
       "text": "Nos alejamos de la estructura tradicional de e-commerce frío para construir un Lookbook de revista rico en imágenes y detalles visuales. El diseño pone el foco en el bienestar como estilo de vida, recordando al usuario que la elegancia en los momentos de descanso es un acto esencial de autocuidado y de sentirse bonita en casa.",
       "sectionTitle": "Detox",
     },
@@ -344,6 +345,7 @@ const DATOS_GLOBALES = {
       "titulo": "Fundación Alma Chile",
       "cliente": "Fundación Alma Chile",
       "year": "2025",
+      "rubro": "Fundación / ONG, Bienestar animal",
       "servicios": ["Identidad Visual", "Ecosistema Social Media", "Diseño Operativo & Eventos", "Merchandising & Recaudación"],
       "herramientas": ["Illustrator", "Procreate", "Canva Pro"],
       "descripcion": "Fundación Alma rescata, rehabilita y promueve la adopción de perritos abandonados, necesitando constantes donaciones para operar. Tras identificar una comunicación desarticulada, el proyecto sistematizó toda su identidad en tres pilares: un sistema gráfico unificado, un ecosistema digital por objetivos en redes sociales, y un despliegue operativo dividido entre herramientas de uso cotidiano para eventos y merchandising para la recaudación de fondos.",
@@ -461,8 +463,9 @@ const DATOS_GLOBALES = {
       "titulo": "BARBARAPUELMA&CIA",
       "cliente": "Bárbara Puelma & Cía. Abogados",
       "year": "2026",
-      "servicios": ["Branding", "Diseño Web", "Optimización LinkedIn"],
-      "herramientas": ["Illustrator", "WordPress", "Figma"],
+      "rubro": "Servicios legales / Estudio jurídico",
+      "servicios": ["Branding", "Diseño Web", "Optimización LinkedIn", "Fotografía"],
+      "herramientas": [ "WordPress", "Illustrator", "Photoshop"],
       "descripcion": "Desarrollo integral de la identidad visual, el sistema de marca y la plataforma web para el estudio jurídico Bárbara Puelma & Cía. El encargo consistió en materializar los valores de rigor, confianza y trayectoria de la firma en un lenguaje gráfico contemporáneo y sofisticado, dotando al estudio de un sistema visual coherente tanto en el entorno digital como en su soporte corporativo.",
       "imagen": "b-web.webp",
       "galeria": [
@@ -503,6 +506,7 @@ const DATOS_GLOBALES = {
       "titulo": "Cute Halloween",
       "cliente": "Ilustración Creativa, Diseño UC",
       "year": "2024",
+      "rubro": "Ilustración y papelería",
       "servicios": ["Pattern Design", "Ilustración"],
       "herramientas": ["Procreate", "Illustrator"],
       "descripcion": "Proyecto para el OPR de Ilustración Creativa. El Desafío era subvertir el cliché de la festividad de Halloween, alejándose de los códigos visuales tradicionales (las brujas, el terror clásico y las paletas oscuras) para proponer un giro autoral. Mi propuesta era traducir la experiencia lúdica de esta fecha -el juego, la recolección de dulces y la estética infantil- hacia un estilo ilustrativo propio y fresco, creando un ecosistema visual que evocara diversión y ternura en lugar de miedo.",
@@ -540,6 +544,7 @@ const DATOS_GLOBALES = {
       "titulo": "PEQUE",
       "cliente": "Ilustración Creativa",
       "year": "2024",
+      "rubro": "Editorial e Ilustración, Infancia y Memoria",
       "servicios": ["Ilustración", "Diseño Editorial"],
       "herramientas": ["Procreate", "InDesign"],
       "descripcion": "A través de las vivencias y la mirada de Peque, una niña chilena de 5 años, este proyecto editorial e ilustrado rescata y pone en valor el imaginario colectivo de la infancia: aquellas teorías mágicas y entrañables —como creer que las vacas café dan leche con chocolate o que la luna nos persigue en el auto— que todos compartimos al crecer. Nacido en el contexto de la Escuela de Diseño UC, dentro del ramo Ilustración Creativa, el fanzine y su extensión digital funcionan como un puente de memoria y empatía para el público adulto, invitándolo a reconectar con su propio niño interior.",
@@ -579,6 +584,7 @@ const DATOS_GLOBALES = {
       "titulo": "Prints",
       "cliente": "Papelaria",
       "year": "2023",
+      "rubro": "Arte y cultura, Papelería ilustrada",
       "servicios": ["Ilustración"],
       "herramientas": ["Procreate"],
       "descripcion": "Proyecto para el OPR de Ilustración Creativa. El Desafío era subvertir el cliché de la festividad de Halloween, alejándose de los códigos visuales tradicionales (las brujas, el terror clásico y las paletas oscuras) para proponer un giro autoral. El objetivo era traducir la experiencia lúdica de esta fecha —el juego, la recolección de dulces y la estética infantil— hacia un estilo ilustrativo propio y fresco, creando un ecosistema visual que evocara diversión y ternura en lugar de miedo.",
