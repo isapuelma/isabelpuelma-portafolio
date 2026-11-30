@@ -4876,3 +4876,23 @@ body.page-exiting {
     background-color: var(--color-bg) !important;
 }
 
+   .editorial-entry .entry-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-top: 1.1rem;
+    padding-bottom: 3px;
+    border-bottom: 1px solid rgba(239, 255, 147, 0.45);
+    color: var(--color-lime);
+    font-size: var(--step-mono);
+    opacity: 0.9;
+    transition: opacity 0.3s ease, transform 0.3s var(--ease-out-expo), border-color 0.3s ease;
+}
+
+.editorial-entry .entry-link:hover {
+    opacity: 1;
+    border-bottom-color: var(--color-lime);
+    transform: translateX(6px);
+}
+
+
