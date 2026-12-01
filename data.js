@@ -119,16 +119,16 @@ const DATOS_GLOBALES = {
       "id": "dolemos",
       "titulo": "DOLEMOS",
       "cliente": "Proyecto de Título UC",
-      "year": "2025",
-      "rubro": "Diseño crítico, Salud y Arte y cultura",
-      "servicios": ["Investigación-Creación", "Branding", "Diseño Museográfico", "Dirección de Arte"],
+      "year": "2026",
+      "rubro": "Diseño crítico, Salud, Arte y cultura",
+      "servicios": ["Investigación-Creación", "Branding", "Diseño Museográfico"],
       "herramientas": ["Adobe Suite", "Figma", "Fotografía"],
       "descripcion": "Dolemos: Laboratorio de Diseño Crítico (DSI) enfocado en la visibilización del dolor invisible. Un proyecto de investigación-acción que integró identidad visual, museografía inmersiva y gestión de contenidos interdisciplinarios para generar justicia narrativa.",
       "imagen": "dolemos-posts-2.webp",
       "galeria": [
         {
           "layout": "full",
-          "src": "dolemos.webp",
+          "src": "dolemos.jpg",
           "sectionTitle": "Inicio"
         },
         {
@@ -170,7 +170,7 @@ const DATOS_GLOBALES = {
           "layout": "full"
         },
         {
-          "src": "dolemos-instagram.webp",
+          "src": "dolemos-instagram.jpg",
           "text": "El proyecto vivió en @proyecto.dolemos, donde se ejecutó una estrategia de contenido basada en el misterio y la revelación. Publicaciones con preguntas directas en rojo y retratos que fusionaban la cara de la paciente con su obra (sin editar) crearon una narrativa de vistazo previo. Esta comunicación orgánica no solo llenó la sala, sino que logró una comunidad activa antes de la inauguración.",
           "layout": "text-right"
         },
@@ -184,7 +184,7 @@ const DATOS_GLOBALES = {
           "layout": "text-right"
         },
         {
-          "src": "dolmos-postales-full.webp",
+          "src": "dolmos-postales-full.jpg",
           "layout": "full"
         },
         {
