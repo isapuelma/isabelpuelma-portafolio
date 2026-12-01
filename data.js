@@ -160,14 +160,10 @@ const DATOS_GLOBALES = {
           "layout": "full"
         },
         {
-          "src": "dolemos.webp",
+          "src": "dolemos.jpg",
           "text": "El proyecto se articuló de manera interdisciplinaria, contando con el respaldo de la Corporación de Fibromialgia y la mediación del psicólogo clínico Rodrigo Cohn, lo que garantizó la contención ética y emocional del proceso. A través de talleres presenciales de cocreación en los que participaron 12 pacientes, el objetivo del DSI fue generar una irrupción en el espacio público, permitiendo a estas mujeres reclamar su justicia narrativa y transformar su silencio en un hecho social compartido.",
           "layout": "text-right",
           "sectionTitle": "Branding"
-        },
-        {
-          "src": "dolemos-paleta.webp",
-          "layout": "full"
         },
         {
           "src": "dolemos-instagram.jpg",
@@ -177,6 +173,16 @@ const DATOS_GLOBALES = {
         {
           "src": "dolemos-posts-2.webp",
           "layout": "full"
+        },
+        {
+          "layout": "editorial-slider",
+          "pages": [
+            { "src": "dolemos-post-3.jpg", "text": "Proceso de cocreación en taller." },
+            { "src": "dolemos-post-7.jpg", "text": "Proceso de cocreación en taller." },
+            { "src": "dolemos-post-5.jpg", "text": "Proceso de cocreación en taller." },
+            { "src": "dolemos-post-4.jpg", "text": "Proceso de cocreación en taller." },
+            { "src": "dolemos-post-2.jpg", "text": "Proceso de cocreación en taller." },
+          ]
         },
         {
           "src": "dolemos-postal-2.webp",
