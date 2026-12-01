@@ -177,11 +177,11 @@ const DATOS_GLOBALES = {
         {
           "layout": "editorial-slider",
           "pages": [
-            { "src": "dolemos-post-3.jpg", "text": "Proceso de cocreación en taller." },
-            { "src": "dolemos-post-7.jpg", "text": "Proceso de cocreación en taller." },
-            { "src": "dolemos-post-5.jpg", "text": "Proceso de cocreación en taller." },
-            { "src": "dolemos-post-4.jpg", "text": "Proceso de cocreación en taller." },
-            { "src": "dolemos-post-2.jpg", "text": "Proceso de cocreación en taller." },
+            { "src": "dolemos-post-3.png", "text": "Proceso de cocreación en taller." },
+            { "src": "dolemos-post-7.png", "text": "Proceso de cocreación en taller." },
+            { "src": "dolemos-post-5.png", "text": "Proceso de cocreación en taller." },
+            { "src": "dolemos-post-4.png", "text": "Proceso de cocreación en taller." },
+            { "src": "dolemos-post-2.png", "text": "Proceso de cocreación en taller." },
           ]
         },
         {
