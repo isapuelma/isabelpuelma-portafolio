@@ -70,9 +70,13 @@ const DATOS_GLOBALES = {
           "layout": "full"
         },
         {
+          "src": "codu-web-full.png",
+          "layout": "full"
+        },
+        {
           "src": "codu-afiche-gigante.webp",
           "text": " La experiencia digital cobró vida en la fiesta de inauguración de enero. Se prepararon archivos milimétricos vectorizados (SVG) para la producción de pendones y gráficas gigantes en vinilo adhesivo instaladas en la fachada del edificio, logrando una inmersión total de la marca durante todo el mes que duró el pop-up.",
-          "layout": "text-left"
+          "layout": "text-right"
         },
         {
           "src": "codu-signo.webp",
