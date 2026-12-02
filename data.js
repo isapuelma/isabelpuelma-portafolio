@@ -221,7 +221,9 @@ const DATOS_GLOBALES = {
           "items": [
             { "prefix": "+", "value": "3.900", "label": "Visitas al Instagram" },
             { "prefix": "+", "value": "50", "label": "Visitantes a la Expo" },
-            { "value": "6.9", "label": "Título de Excelencia UC" }
+            { "value": "6.9", "label": "Título de Excelencia UC" },
+            { "value": "1", "label": "Presentado como ponencia en Congreso Internacional Intersecciones 2026, Tecnológico de Monterrey" },
+            { "value": "1", "label": "Seleccionado para Congreso CTCI, Diseño y Género Universidad de Chile 2027" }
           ]
         }
       ],
