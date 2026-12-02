@@ -405,6 +405,63 @@ const DATOS_GLOBALES = {
       ]
     },
     {
+  "id": "behealthy",
+  "titulo": "BeHealthy",
+  "cliente": "BeHealthy Chile",
+  "year": "2025",
+  "rubro": "Salud y Bienestar, Suplementos naturales",
+  "servicios": ["Branding", "Packaging & Normativa Legal", "Diseño UI/UX"],
+  "herramientas": ["Illustrator", "Figma", "Shopify", "Canva Pro"],
+  "descripcion": "Behealthy, marca de suplementos basados en ingredientes naturales, necesitaba dar un salto de madurez visual. El reto principal no era únicamente rediseñar empaques para vender más, sino transformar un simple catálogo de productos en una plataforma que transmitiera verdadero bienestar y confianza en cada punto de contacto. El proyecto comenzó con la reestructuración de su línea estrella y, debido al éxito de la implementación, evolucionó hacia la dirección de arte integral de la marca, abarcando lanzamientos físicos, ecosistema digital y estrategia de contenidos.",
+  "cita": "Dirección de arte integral: desde la precisión técnica de la etiqueta médica hasta la experiencia de compra en Shopify.",
+  "imagen": "behealthy-melena.png",
+  "categoria": "Branding",
+  "filtro": ["branding", "packaging"],
+  "claseTamano": "item-wide",
+  "galeria": [
+    /* =========================================================================
+       PILAR 1: IDENTIDAD VISUAL & ARQUITECTURA DE MARCA
+       ========================================================================= */
+    {
+      "layout": "full",
+      "src": "behealthy-fondo.gif",
+      "sectionTitle": "Intro",
+    },
+    {
+      "layout": "text-left",
+      "src": "behealthy-claro.jpg",
+      "text": "Nos alejamos de la estructura tradicional de e-commerce frío para construir un Lookbook de revista rico en imágenes y detalles visuales. El diseño pone el foco en el bienestar como estilo de vida, recordando al usuario que la elegancia en los momentos de descanso es un acto esencial de autocuidado y de sentirse bonita en casa.",
+      "sectionTitle": "Identidad Visual",
+    },
+        {
+      "layout": "narrative-center",
+      "subtitle": "PILAR 01 /// IDENTIDAD VISUAL & SISTEMA BASE",
+      "text": "El punto de partida consistió en tomar la base y la esencia del logo original, sometiéndolo a una reingeniería para resolver problemas de legibilidad y escalabilidad. Se creó un sistema de 3 variantes (Principal, Alternativo e Icono) y se expandió el universo visual para otorgar versatilidad a la fundación."
+    },
+    {
+      "layout": "full",
+      "src": "behealthy-paleta.jpg",
+      "sectionTitle": "Identidad Visual",
+    },
+    {
+      "layout": "text-left",
+      "src": "behealthy-melena.png",
+      "text": "Nos alejamos de la estructura tradicional de e-commerce frío para construir un Lookbook de revista rico en imágenes y detalles visuales. El diseño pone el foco en el bienestar como estilo de vida, recordando al usuario que la elegancia en los momentos de descanso es un acto esencial de autocuidado y de sentirse bonita en casa.",
+      "sectionTitle": "Intro",
+    },
+    {
+      "layout": "full",
+      "src": "behealthy-gotero-sombras.jpg",
+    },
+    {
+      "layout": "text-left",
+      "src": "detox-gomitas.png",
+      "text": "Nos alejamos de la estructura tradicional de e-commerce frío para construir un Lookbook de revista rico en imágenes y detalles visuales. El diseño pone el foco en el bienestar como estilo de vida, recordando al usuario que la elegancia en los momentos de descanso es un acto esencial de autocuidado y de sentirse bonita en casa.",
+      "sectionTitle": "Detox",
+    },
+  ]
+},
+    {
       "id": "puelma",
       "titulo": "BARBARAPUELMA&CIA",
       "cliente": "Bárbara Puelma & Cía. Abogados",
