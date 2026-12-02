@@ -175,16 +175,6 @@ const DATOS_GLOBALES = {
           "layout": "full"
         },
         {
-          "layout": "editorial-slider",
-          "pages": [
-            { "src": "dolemos-post-3.png", "text": "Proceso de cocreación en taller." },
-            { "src": "dolemos-post-7.png", "text": "Proceso de cocreación en taller." },
-            { "src": "dolemos-post-5.png", "text": "Proceso de cocreación en taller." },
-            { "src": "dolemos-post-4.png", "text": "Proceso de cocreación en taller." },
-            { "src": "dolemos-post-2.png", "text": "Proceso de cocreación en taller." },
-          ]
-        },
-        {
           "src": "dolemos-postal-2.webp",
           "text": "Piezas gráficas para interacción directa con el público.",
           "layout": "text-right"
@@ -222,8 +212,6 @@ const DATOS_GLOBALES = {
             { "prefix": "+", "value": "3.900", "label": "Visitas al Instagram" },
             { "prefix": "+", "value": "50", "label": "Visitantes a la Expo" },
             { "value": "6.9", "label": "Título de Excelencia UC" },
-            { "value": "1", "label": "Presentado como ponencia en Congreso Internacional Intersecciones 2026, Tecnológico de Monterrey" },
-            { "value": "1", "label": "Seleccionado para Congreso CTCI, Diseño y Género Universidad de Chile 2027" }
           ]
         }
       ],
